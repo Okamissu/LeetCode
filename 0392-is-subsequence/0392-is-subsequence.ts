@@ -6,9 +6,6 @@ function isSubsequence(s: string, t: string): boolean {
             i++;
         }
 
-        if (i === s.length) {
-            return true;
-        }
     }
 
     return i === s.length;
