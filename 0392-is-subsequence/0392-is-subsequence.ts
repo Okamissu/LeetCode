@@ -1,12 +1,11 @@
 function isSubsequence(s: string, t: string): boolean {
-    let i = 0;
+    let i = 0
 
-    for (const char of t) {
-        if (char === s[i]) {
-            i++;
+    for(let char of t){
+        if (s[i] === char){
+            i++
         }
-
     }
 
-    return i === s.length;
-}
+    return s.length === i
+};
